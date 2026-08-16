@@ -14,6 +14,255 @@ that support millions of users.
 
 ---
 
+### 🛠️ Tech Stack & Skills
+
+<p align="left">
+    <ul style="list-style: none; padding-left: 0; line-height: 1.6;">
+        <li>
+            <strong>👩‍💻 Languages:</strong>
+            <ul>
+                <li>
+                    <strong>⚙️ Backend</strong>
+                    <ul style="padding: 0;margin: 0;">
+                        <li style="display: inline;">
+                            <a href="https://www.php.net" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://nodejs.org" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://www.python.org" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>🎨 Frontend</strong>
+                    <ul style="padding: 0;margin: 0;">
+                        <li style="display: inline;">
+                            <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original-wordmark.svg" alt="bootstrap" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
+                                <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://angular.io" target="_blank" rel="noreferrer">
+                                <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>📦 Framework</strong>
+                    <ul style="padding: 0;margin: 0;">
+                        <li style="display: inline;">
+                            <a href="https://laravel.com/" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-line.svg" alt="laravel" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://codeigniter.com" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/codeigniter/codeigniter-plain.svg" alt="codeigniter" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://expressjs.com" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://flask.palletsprojects.com" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="flask" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>🗄️ Databases</strong>
+                    <ul>
+                        <li>
+                            <strong>Relational Database (SQL)</strong>
+                            <ul style="padding: 0;margin: 0;">
+                                <li style="display: inline;">
+                                    <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer">
+                                        <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40" style="background-color: #ffffff;"/>
+                                    </a>
+                                </li>
+                                <li style="display: inline;">
+                                    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+                                        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" style="background-color: #ffffff;"/>
+                                    </a>
+                                </li>
+                                <li style="display: inline;">
+                                    <a href="https://mariadb.org/" target="_blank" rel="noreferrer">
+                                        <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40" style="background-color: #ffffff;"/>
+                                    </a>
+                                </li>
+                                <li style="display: inline;">
+                                    <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
+                                        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40" style="background-color: #ffffff;"/>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <strong>Document Stores (NoSQL)</strong>
+                            <ul style="padding: 0;margin: 0;">
+                                <li style="display: inline;">
+                                    <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
+                                        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40" style="background-color: #ffffff;"/>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <strong>In-Memory Database</strong>
+                            <ul style="padding: 0;margin: 0;">
+                                <li style="display: inline;">
+                                    <a href="https://redis.io/" target="_blank" rel="noreferrer">
+                                        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="redis" width="40" height="40" style="background-color: #ffffff;"/>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>☁️ Cloud Services</strong>
+                    <ul style="padding: 0;margin: 0;">
+                        <li style="display: inline;">
+                            <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="Amazon Web Services (AWS)" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://cloud.google.com" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud Platform (gcp)" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://azure.microsoft.com" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Microsoft Azure" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Version Control</strong>
+                    <ul style="padding: 0;margin: 0;">
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="gitlab" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bitbucket/bitbucket-original.svg" alt="bitbucket" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>📊 Data Visualization</strong>
+                    <ul style="padding: 0;margin: 0;">
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/datadog/datadog-original.svg" alt="datadog" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/newrelic/newrelic-original.svg" alt="newrelic" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/elasticsearch/elasticsearch-original.svg" alt="elasticsearch" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://grafana.com" target="_blank" rel="noreferrer">
+                                <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opentelemetry/opentelemetry-original.svg" alt="opentelemetry" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-line.svg" alt="prometheus" width="40" height="40" style="background-color: #ffffff;"/>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>💻 Software Tools & Practices</strong>
+                    <ul style="padding: 0;margin: 0;">
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="" target="_blank" rel="noreferrer">
+                                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" alt="pycharm" width="40" height="40"/>
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://postman.com" target="_blank" rel="noreferrer">
+                                <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ui>
+</p>
+
+---
+
 ### 🎯 Career Vision
 
 **Goal:** Focused on transitioning into engineering leadership roles such as Technical Lead Engineer (TLE), Staff
@@ -24,6 +273,16 @@ I'm focused on:
 - Mentoring and growing engineering teams
 - Driving engineering culture and standards
 - Making strategic technical decisions that shape products and organizations
+
+---
+
+### 🌱 I'm Currently Learning
+
+- **Programming Languages** - Exploring new paradigms and languages
+- **Data Structures & Algorithms** - Sharpening fundamentals for complex problem-solving
+- **System Design** - Designing large-scale distributed systems
+- **AI/ML & Generative AI** - Understanding ML architectures and Gen AI applications
+- **Modern Tech Stack** - Staying updated with emerging technologies and best practices
 
 ---
 
@@ -107,12 +366,12 @@ When I'm not architecting systems, I'm diving deep into **DSA, System Design, an
 
 <p align="left">
     <ul style="list-style: none; padding: 0;margin: 0; line-height: 1.6;">
-        <li style="display: inline;">
+        <!-- <li style="display: inline;">
             <img src="https://github-readme-stats.vercel.app/api/top-langs?username=rupeshchoudhary23&show_icons=true&locale=en&layout=compact" alt="rupeshchoudhary23"/>
         </li>
         <li style="display: inline;">
             <img src="https://github-readme-stats.vercel.app/api?username=rupeshchoudhary23&show_icons=true&locale=en" alt="rupeshchoudhary23"/>
-        </li>
+        </li> -->
         <li style="display: inline;">
             <img src="https://github-readme-streak-stats.herokuapp.com/?user=rupeshchoudhary23&" alt="rupeshchoudhary23"/>
         </li>
