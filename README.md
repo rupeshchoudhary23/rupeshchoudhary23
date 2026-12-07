@@ -1,5 +1,29 @@
 <div align="center">
-    <img src="images/banners/github-header-banner-2.png" alt="Profile Banner" width="100%" height="300"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=timeGradient&section=header&reversal=false&text=Rupesh+Choudhary&textBg=false&fontSize=50&fontAlign=50&fontAlignY=40&animation=fadeIn&rotate=0&strokeWidth=0&desc=Senior+Software+Engineer&descSize=30&descAlign=50&descAlignY=60" alt="Profile Banner" width="100%" height="300"/>
+
+<p>
+    <!--
+    <a href="https://portfolio.wowdev.in/">
+        <img src="https://img.shields.io/badge/Portfolio-portfolio.wowdev.in-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    </a>
+    <a href="https://www.youtube.com/@harsh-monitor">
+        <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+    </a>
+    -->
+    <a href="https://www.linkedin.com/in/rupeshchoudhary23">
+        <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="mailto:rupeshchoudhary.indore@gmail.com">
+        <img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+    <a href="http://www.instagram.com/being_harsh_sahu">
+        <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    </a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=rupeshchoudhary23&label=Profile%20views&color=0891b2&style=flat-square" alt="profile views" />
+
 </div>
 
 ## 🚀 About Me
@@ -37,9 +61,9 @@ I'm focused on:
 
 | Company | Position | Duration |
 |---|---|---|
-| Walkover Web Solution Pvt. Ltd. | Software Development Engineer (SDE) - L3 | 2020-03 - Present |
-| Hiteshi Infotech Pvt. Ltd. | Software Development Engineer (SDE) - L2 | 2017-10 - 2020-02 |
-| Monad InfoTech | Software Development Engineer (SDE) - L1 | 2014-05 - 2017-09 |
+| Walkover Web Solution Pvt. Ltd. | Software Development Engineer (SDE) - L3 | 2020-03 to Present |
+| Hiteshi Infotech Pvt. Ltd. | Software Development Engineer (SDE) - L2 | 2017-10 to 2020-02 |
+| Monad InfoTech | Software Development Engineer (SDE) - L1 | 2014-05 to 2017-09 |
 
 ---
 
@@ -199,7 +223,7 @@ I'm focused on:
     <img src="https://www.readmecodegen.com/api/social-icon?name=postman&size=32" alt="postman"/>
 </a>
 
-### ☁️ Cloud Solution Architect (SRE / DevOps / MLOps / Solution Architect)
+### ☁️ Cloud Solution
 
 <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
     <img src="https://www.readmecodegen.com/api/social-icon?name=aws&size=32" alt="aws"/>
@@ -307,7 +331,6 @@ I'm actively looking to:
 &nbsp;&nbsp;&nbsp;
 
 **Let's build something extraordinary together!**
-🚀 *Open to discussions about **Tech Lead/Staff Engineer/Principal Engineer roles** and **strategic technical partnerships***
 
 ---
 
@@ -352,6 +375,7 @@ When I'm not architecting systems, I'm diving deep into **DSA, System Design, an
 ---
 
 ## 🏆 Something to keep me accountable:
+
 ### 📊 GitHub Stats & Activity
 
 <div align="center">
@@ -375,4 +399,4 @@ When I'm not architecting systems, I'm diving deep into **DSA, System Design, an
 
 ---
 
-*Last Updated: August 2026*
+*Last Updated: December 2026*
