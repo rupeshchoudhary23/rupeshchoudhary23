@@ -17,12 +17,10 @@
     <a href="mailto:rupeshchoudhary.indore@gmail.com">
         <img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
     </a>
-    <a href="http://www.instagram.com/being_harsh_sahu">
+    <a href="https://instagram.com/rupeshchoudhary23">
         <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
     </a>
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=rupeshchoudhary23&label=Profile%20views&color=0891b2&style=flat-square" alt="profile views" />
 
 </div>
 
@@ -51,19 +49,7 @@ I'm focused on:
 
 ## 💻 Current Work
 
-- 🔭 I'm currently working on [**MSG91**](https://msg91.com) CPaaS
-- 👯 I'm looking to collaborate on **System design**, **developer tooling**, or **anything automation-related**
-
-
----
-
-## 💼 Work Experience
-
-| Company | Position | Duration |
-|---|---|---|
-| Walkover Web Solution Pvt. Ltd. | Software Development Engineer (SDE) - L3 | 2020-03 to Present |
-| Hiteshi Infotech Pvt. Ltd. | Software Development Engineer (SDE) - L2 | 2017-10 to 2020-02 |
-| Monad InfoTech | Software Development Engineer (SDE) - L1 | 2014-05 to 2017-09 |
+- 🔭 I’m currently working at [**Walkover**](https://walkover.in), contributing to the development and innovation of its product [**MSG91**](https://msg91.com)
 
 ---
 
@@ -71,120 +57,43 @@ I'm focused on:
 
 ### 👩‍💻 Programming Languages / Backend Development
 
-<a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=php&size=32" alt="php"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=nodejs&size=32" alt="nodejs"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=python&size=32" alt="python"/>
-</a>
+<img src="https://skillicons.dev/icons?i=php,py,nodejs,java,c,cpp&perline=8" />
 
 ### 🗄️ Databases
 
 #### Relational Database (SQL):
 
-<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=sqlite&size=32&color=%23ffffff" alt="sqlite"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=mysql&size=32&color=%23ffffff" alt="mysql"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://mariadb.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=mariadb&size=32&color=%23ffffff" alt="mariadb"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=postgresql&size=32&color=%23ffffff" alt="postgresql"/>
-</a>
+<img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres&perline=8" />
 
 #### Document Database (NoSQL):
 
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=mongodb&size=32" alt="mongodb"/>
-</a>
-&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mongodb&perline=8" />
 
 #### In-Memory Database:
 
-<a href="https://redis.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=redis&size=32" alt="redis"/>
-</a>
-&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=redis&perline=8" />
 
 ### 🎨 Frontend Development
 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=html5&size=32" alt="html5"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=css3&size=32" alt="css3"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=bootstrap&size=32" alt="bootstrap"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=tailwindcss&size=32" alt="tailwindcss"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=typescript&size=32" alt="typescript"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=react&size=32" alt="reactJS"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://angular.io" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=angular&size=32" alt="angular"/>
-</a>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,materialui,js,ts,react,angular&perline=8" />
+
 
 ### 💻 Framework
 
-<a href="https://laravel.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=laravel&size=32" alt="laravel"/>
-</a>
-&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=laravel,express,flask,fastapi&perline=8" />
+
 <a href="https://codeigniter.com" target="_blank" rel="noreferrer">
     <img src="https://www.readmecodegen.com/api/social-icon?name=codeigniter&size=32" alt="codeigniter"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=express&size=32&color=%23ffffff" alt="express"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://flask.palletsprojects.com" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=flask&size=32&color=%23ffffff" alt="flask"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=fastapi&size=32" alt="fastapi"/>
 </a>
 
 ### 💻 Version Control
 
-<a href="https://about.gitlab.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=gitlab&size=32" alt="gitlab"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=github&size=32&color=%23ffffff" alt="github"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://bitbucket.org" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=bitbucket&size=32" alt="bitbucket"/>
-</a>
+<img src="https://skillicons.dev/icons?i=gitlab,github,bitbucket&perline=8" />
 
 ### 📊 Data Visualization
 
+<img src="https://skillicons.dev/icons?i=grafana,elasticsearch,prometheus&perline=8" />
+&nbsp;&nbsp;&nbsp;
 <a href="" target="_blank" rel="noreferrer">
     <img src="https://www.readmecodegen.com/api/social-icon?name=datadog&size=32&color=%23ffffff" alt="datadog"/>
 </a>
@@ -194,48 +103,16 @@ I'm focused on:
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=elasticsearch&size=32&color=%23ffffff" alt="elasticsearch"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://grafana.com" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=grafana&size=32" alt="grafana"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="" target="_blank" rel="noreferrer">
     <img src="https://www.readmecodegen.com/api/social-icon?name=opentelemetry&size=32&color=%23ffffff" alt="opentelemetry"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=prometheus&size=32" alt="prometheus"/>
 </a>
 
 ### 💻 Software Tools
 
-<a href="" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=pycharm&size=32&color=%23ffffff" alt="pycharm"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=postman&size=32" alt="postman"/>
-</a>
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,postman&perline=8" />
 
 ### ☁️ Cloud Solution
 
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=aws&size=32" alt="aws"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://cloud.google.com" target="_blank" rel="noreferrer">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=googlecloud&size=32" alt="googlecloud"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://azure.microsoft.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Microsoft Azure" width="32" height="32"/>
-</a>
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure&perline=8" />
 
 ### 💻 AI/ML
 
@@ -316,7 +193,7 @@ I'm actively looking to:
 
 
 🌐 Social Media
-
+<!--
 <a href="https://twitter.com/rupeshchoudhary23" target="_blank">
     <img src="https://www.readmecodegen.com/api/social-icon?name=twitter&size=32" alt="twitter"/>
 </a>
@@ -325,6 +202,7 @@ I'm actively looking to:
     <img src="https://www.readmecodegen.com/api/social-icon?name=facebook&size=32" alt="facebook"/>
 </a>
 &nbsp;&nbsp;&nbsp;
+-->
 <a href="https://instagram.com/rupeshchoudhary23" target="_blank">
     <img src="https://www.readmecodegen.com/api/social-icon?name=instagram&size=32" alt="instagram"/>
 </a>
@@ -392,10 +270,10 @@ When I'm not architecting systems, I'm diving deep into **DSA, System Design, an
 
 **Thank you for visiting my profile! 😊**
 
-![Visitor Count](https://komarev.com/ghpvc/?username=rupeshchoudhary23&label=Profile%20Visitors&color=blueviolet&style=flat-square)
-
-![Profile Views](https://komarev.com/ghpvc/?username=rupeshchoudhary23&color=brightgreen&style=flat-square&label=Profile+Views)
+<img src="https://komarev.com/ghpvc/?username=rupeshchoudhary23&label=Profile%20views&color=0891b2&style=flat-square" alt="profile views" />
 </div>
+
+
 
 ---
 
